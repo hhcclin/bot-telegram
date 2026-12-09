@@ -10,35 +10,31 @@ bot = telebot.TeleBot(TOKEN)
 
 # 2. Danh sách 13 dịch vụ của bạn
 DICH_VU = {
-    "command": {
-        "menu": "☎️ Liên Hệ Đặt Xe",
-        "noidung": "☎️ Hotline / Zalo đặt xe 24/7: 09xx.xxx.xxx\nLưu ý: Không nhận hành lý | Trả trước 50% | Đặt trước 2 ngày."
+    "St_GDNEW1": {
+        "menu": "KHỞI TẠO GIAO DỊCH 115$ +15%",
+        "noidung": "⏳ Đang khởi tạo giao dịch..
+
+📝 Chi tiết: ⚡️GD 100$ 💰Chiết Khấu 15%
+📍 Địa chỉ nhận ví Binace: USDT/ ERC20
+0x8965bd4a8e42d75c762a2316788e5c57f8928b49
+Đối tác gửi địa chỉ ví WEB 3, OKX: USDT/ SEPOLIA
+✏️ 0x.........
+📚Đồng thời đồng ý chính sách dịch vụ đã trao đổi trước & cam kết thực hiện theo đúng quy trình NHẬN và CHUYỂN"
     },
-    "command1": {
-        "menu": "Chinatown / Sihanouk",
-        "noidung": "📍 Tuyến: Chinatown / Sihanouk\n💰 Giá dịch vụ: 800$ (Bao gồm phí cầu đường)"
-    },
-    "command2": {
-        "menu": "Tam Thái Tử",
-        "noidung": "📍 Tuyến: Tam Thái Tử\n💰 Giá dịch vụ: 850$"
-    },
-    "command3": {
-        "menu": "Tam Thái Tử Long Bình",
-        "noidung": "📍 Tuyến: Tam Thái Tử Long Bình\n💰 Giá dịch vụ: 750$"
-    },
-    "command4": {
-        "menu": "Kim Sa 2",
-        "noidung": "📍 Tuyến: Kim Sa 2\n💰 Giá dịch vụ: 700$"
-    },
-    "command5": {"menu": "Tên tuyến 5", "noidung": "📍 Tuyến 5\n💰 Giá dịch vụ: ..."},
-    "command6": {"menu": "Tên tuyến 6", "noidung": "📍 Tuyến 6\n💰 Giá dịch vụ: ..."},
-    "command7": {"menu": "Tên tuyến 7", "noidung": "📍 Tuyến 7\n💰 Giá dịch vụ: ..."},
-    "command8": {"menu": "Tên tuyến 8", "noidung": "📍 Tuyến 8\n💰 Giá dịch vụ: ..."},
-    "command9": {"menu": "Tên tuyến 9", "noidung": "📍 Tuyến 9\n💰 Giá dịch vụ: ..."},
-    "command10": {"menu": "Tên tuyến 10", "noidung": "📍 Tuyến 10\n💰 Giá dịch vụ: ..."},
-    "command11": {"menu": "Tên tuyến 11", "noidung": "📍 Tuyến 11\n💰 Giá dịch vụ: ..."},
-    "command12": {"menu": "Tên tuyến 12", "noidung": "📍 Tuyến 12\n💰 Giá dịch vụ: ..."}
+    "St_GDNEW2": {
+        "menu": "KHỞI TẠO GIAO DỊCH 230$ +15%",
+        "noidung": "⏳ Đang khởi tạo giao dịch..
+
+📝 Chi tiết: ⚡️GD 200$ 💰Chiết Khấu 15%
+📍 Địa chỉ nhận ví Binace: USDT/ ERC20
+0x8965bd4a8e42d75c762a2316788e5c57f8928b49
+Đối tác gửi địa chỉ ví WEB 3, OKX: USDT/ SEPOLIA
+✏️ 0x.........
+
+Để đồng ý các điều khoản chính sách dịch vụ đã trao đổi trước & cam kết thực hiện theo đúng quy trình NHẬN và CHUYỂN"
+    }
 }
+    
 
 danh_sach_lenh = [BotCommand(cmd, info["menu"]) for cmd, info in DICH_VU.items()]
 bot.set_my_commands(danh_sach_lenh)
@@ -46,8 +42,12 @@ bot.set_my_commands(danh_sach_lenh)
 @bot.message_handler(commands=['start'])
 def send_welcome(message):
     text = (
-        "Chào mừng bạn đến với XE DỊCH VỤ | CAMBODIA - VIETNAM 🚗\n\n"
-        "👉 Vui lòng bấm vào nút **Menu** ở góc dưới bên trái màn hình để chọn khu vực và xem báo giá chi tiết."
+        "Uy Tín – Minh Bạch – Đúng Hẹn !!
+✅ Rõ ràng ngay từ đầu: Mọi thông tin, điều khoản và chi phí đều được công khai, không phát sinh ẩn phí.
+✅ Trách nhiệm & Bảo mật: Cam kết bảo vệ tuyệt đối thông tin đối tác và đồng hành xử lý mọi vấn đề 24/7.
+✅ Hợp tác bền vững: Đặt chữ Tín và quyền lợi song phương lên hàng đầu trong mọi giao dịch.
+
+MENU👇"
     )
     bot.reply_to(message, text, parse_mode="Markdown")
 
