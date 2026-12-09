@@ -19,7 +19,7 @@ DICH_VU = {
 0x8965bd4a8e42d75c762a2316788e5c57f8928b49
 Đối tác gửi địa chỉ ví WEB 3, OKX: USDT/ SEPOLIA
 ✏️ 0x.........
-📚Đồng thời đồng ý chính sách dịch vụ đã trao đổi trước & cam kết thực hiện theo đúng quy trình NHẬN và CHUYỂN"
+Để đồng ý các điều khoản chính sách dịch vụ đã trao đổi trước & cam kết thực hiện theo đúng quy trình NHẬN và CHUYỂN"
     },
     "St_GDNEW2": {
         "menu": "KHỞI TẠO GIAO DỊCH 230$ +15%",
