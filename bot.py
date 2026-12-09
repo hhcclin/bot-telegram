@@ -1,15 +1,14 @@
-cat << 'EOF' > /home/hhcclin/bot.py
+import os
+import threading
+from http.server import HTTPServer, BaseHTTPRequestHandler
 import telebot
-from telebot import apihelper
 from telebot.types import BotCommand
 
-# Cấu hình Proxy bắt buộc cho tài khoản miễn phí PythonAnywhere
-apihelper.proxy = {'https': 'http://proxy.server:3128'}
-
-# Thay mã Token của bạn vào đây
-TOKEN = '7853424419:AAG4K8hnKo8Rpp3HraQ4HxxtcmwKpUtlDq8'
+# 1. Dán mã Token mới của bạn vào đây
+TOKEN = '7853424419:AAG4K8hnKo8Bpp3hRaQ4HxXtcmsKpUtlDq8'
 bot = telebot.TeleBot(TOKEN)
 
+# 2. Danh sách 13 dịch vụ của bạn
 DICH_VU = {
     "command": {
         "menu": "☎️ Liên Hệ Đặt Xe",
@@ -58,6 +57,19 @@ def tra_loi_dich_vu(message):
     if cmd in DICH_VU:
         bot.reply_to(message, DICH_VU[cmd]["noidung"])
 
+# Tạo cổng Web ảo để chạy miễn phí 100% trên Render Web Service
+class KeepAliveHandler(BaseHTTPRequestHandler):
+    def do_GET(self):
+        self.send_response(200)
+        self.end_headers()
+        self.wfile.write(b"Bot is running!")
+
+def run_web():
+    port = int(os.environ.get("PORT", 8080))
+    server = HTTPServer(("0.0.0.0", port), KeepAliveHandler)
+    server.serve_forever()
+
+threading.Thread(target=run_web, daemon=True).start()
+
 print("Bot đã đồng bộ Menu và đang hoạt động...")
 bot.infinity_polling()
-EOF
