@@ -49,7 +49,7 @@ def tra_loi_dich_vu(message):
 
 # Luồng tự động nhắn ngẫu nhiên kèm số thứ tự tăng dần 24/24
 def tu_dong_nhan_ngau_nhien():
-    so_thu_tu = 1
+    so_thu_tu = 65463215
     while True:
         try:
             if GROUP_ID != -1001234567890:
