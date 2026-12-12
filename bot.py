@@ -9,7 +9,7 @@ from telebot.types import BotCommand
 # 1. Cấu hình cơ bản
 TOKEN = '7853424419:AAG4K8hnKo8Bpp3hRaQ4HxXtcmsKpUtlDq8'
 GROUP_ID = -5371067822  # Thay bằng ID nhóm của bạn (gõ /layid trong nhóm để lấy)
-THOI_GIAN_LAP = 180        # 180 giây = 3 phút
+THOI_GIAN_LAP = 30        # 180 giây = 3 phút
 
 bot = telebot.TeleBot(TOKEN)
 
