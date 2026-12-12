@@ -15,8 +15,8 @@ bot = telebot.TeleBot(TOKEN)
 
 # 2. Hai nội dung để bot chọn ngẫu nhiên
 NOI_DUNG_MAU = [
-    "⚪ **#PHIÊN** - CON",
-    "⚫ **#PHIÊN** - CÁI"
+    " **#PHIÊN** - CON",
+    " **#PHIÊN** - CÁI"
 ]
 
 # 3. Cấu hình Menu khi khách nhắn riêng cho bot
