@@ -367,13 +367,18 @@ def scan_usdt_worker():
         time.sleep(25)
 
 
-@app.route('/')
-def keep_alive():
-    return "Shop Bot is running 24/7!", 200
-
+@app.route('/' + BOT_TOKEN, methods=['POST'])
+def getMessage():
+    json_string = request.get_data().decode('utf-8')
+    update = telebot.types.Update.de_json(json_string)
+    bot.process_new_updates([update])
+    return "!", 200
 
 if __name__ == "__main__":
     threading.Thread(target=scan_usdt_worker, daemon=True).start()
-    threading.Thread(target=lambda: bot.infinity_polling(skip_pending=True), daemon=True).start()
+    bot.remove_webhook()
+    time.sleep(1)
+    bot.set_webhook(url="https://onrender.com" + BOT_TOKEN)
     port = int(os.environ.get("PORT", 10000))
     app.run(host="0.0.0.0", port=port)
+
