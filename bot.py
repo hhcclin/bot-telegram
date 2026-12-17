@@ -9,13 +9,13 @@ from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 from pymongo import MongoClient
 
 # ================= 1. CẤU HÌNH HỆ THỐNG (LẤY TỪ RENDER ENV) =================
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "DIEN_TOKEN_BOT_CUA_BAN")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "7853424419:AAG4K8hnKo8Bpp3hRaQ4HxXtcmsKpUtlDq8")
 MONGO_URI = os.environ.get("MONGO_URI", "DIEN_LINK_MONGODB_ATLAS")
-ADMIN_ID = int(os.environ.get("ADMIN_ID", "123456789"))  # Thay bằng ID Telegram của bạn
+ADMIN_ID = int(os.environ.get("ADMIN_ID", "linhhcc"))  # Thay bằng ID Telegram của bạn
 
 # Cấu hình Ngân hàng VN (VietQR + SePay)
-BANK_ID = os.environ.get("BANK_ID", "MB")              # VD: MB, VCB, TCB, ACB, VPB
-BANK_ACC = os.environ.get("BANK_ACC", "0123456789")    # Số tài khoản nhận tiền
+BANK_ID = os.environ.get("BANK_ID", "STB")              # VD: MB, VCB, TCB, ACB, VPB
+BANK_ACC = os.environ.get("BANK_ACC", "911995")    # Số tài khoản nhận tiền
 
 # Cấu hình Ví Crypto (USDT)
 USDT_BEP20 = os.environ.get("USDT_BEP20", "0xDiaChiViBEP20CuaBan")
