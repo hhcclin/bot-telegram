@@ -26,7 +26,7 @@ bot = telebot.TeleBot(BOT_TOKEN)
 app = Flask(__name__)
 
 # Kết nối MongoDB Atlas
-client = MongoClient(MONGO_URI)
+client = MongoClient("mongodb+srv://botuser:Bot123456@DUOI_CUM_MAY_CHU_CUA_BAN.mongodb.net/?retryWrites=true&w=majority")
 db = client["telegram_shop_db"]
 users_col = db["users"]
 inv_col = db["inventory"]
