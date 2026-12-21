@@ -10,7 +10,7 @@ from pymongo import MongoClient
 
 # ================= 1. CẤU HÌNH HỆ THỐNG =================
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "8962985336:AAFAzlc3-5BMnb9CLMd7dK_KWBserQbbs2Q")
-MONGO_URI = os.environ.get("MONGO_URI", "mongodb+srv://hhcclin_db_user:Newpass88@cluster.mongodb.net/?retryWrites=true&w=majority&authSource=admin")
+MONGO_URI = os.environ.get("MONGO_URI", "mongodb://hhcclin_db_user:Newpass88@ac-9dkmvui-shard-00-00.0fx2ycd.mongodb.net:27017,ac-9dkmvui-shard-00-01.0fx2ycd.mongodb.net:27017,ac-9dkmvui-shard-00-02.0fx2ycd.mongodb.net:27017/?ssl=true&replicaSet=atlas-upsof4-shard-0&authSource=admin")
 ADMIN_ID = int(os.environ.get("ADMIN_ID", "6273066670"))
 
 BANK_ID = os.environ.get("BANK_ID", "STB")
