@@ -9,7 +9,7 @@ from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 from pymongo import MongoClient
 
 # ================= 1. CẤU HÌNH HỆ THỐNG =================
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "8962985336:AAEnv3wvLiHjTcrXu9nwWAFp5rHORtsGuMU")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "8962985336:AAFAzlc3-5BMnb9CLMd7dK_KWBserQbbs2Q")
 MONGO_URI = os.environ.get("MONGO_URI", "mongodb+srv://hhcclin_db_user:Newpass88@cluster0.otx2ycd.mongodb.net/?retryWrites=true&w=majority")
 ADMIN_ID = int(os.environ.get("ADMIN_ID", "6273066670"))
 
